@@ -18,7 +18,7 @@ Supabase ── PostgreSQL (RLS · 트리거 · 함수)
    └──▶ Cloud Run 워커 (Node + ffmpeg): 영상 원본 → H.264 mp4 · 포스터 · 미리보기
 ```
 
-규모: 마이그레이션 124개 · 테이블 31개 · RLS 정책 86개 · Edge Function 19개. 이 저장소에는 그중 일부만 담았다.
+규모: 마이그레이션 124개 · 테이블 31개 · RLS 정책 86개 · Edge Function 18개. 이 저장소에는 그중 일부만 담았다.
 
 ## 파일별 설명
 
